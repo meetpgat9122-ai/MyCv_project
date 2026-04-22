@@ -7,6 +7,9 @@ This is my CV website built using HTML.
 ## 🔗 Live Project
 https://your-username.github.io/my-cv-project/
 
+## 🔗 Project URL
+https://meetpgat9122-ai.github.io/MyCv_project/
+
 ## 🚀 Features
 - Semantic HTML
 - SEO Meta Tags
